@@ -1,0 +1,8 @@
+# окружение и настройки
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
