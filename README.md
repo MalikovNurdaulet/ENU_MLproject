@@ -1,7 +1,6 @@
 <div align="center">
 
-# 🏙️ Проект
-g
+# 🏙️ Machine Learning web service for price prediction in Kazakhstan
 ### 
 
 **Студент:** Маликов Нурдаулет  
